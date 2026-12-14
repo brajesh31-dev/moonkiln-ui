@@ -1,0 +1,37 @@
+{
+  "name": "@brajesh31-dev/moonkiln-ui-glaze-pull",
+  "version": "1.0.0",
+  "description": "Drag the porcelain rim to spread indigo glaze. On release the liquid rolls back into its resting curve. Use the range control to set the same value without dragging.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "homepage": "https://brajesh31-dev.github.io/moonkiln-ui/glaze-pull/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moonkiln-ui.git",
+    "directory": "glaze-pull"
+  },
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/issues"
+  },
+  "keywords": [
+    "web-components",
+    "animation",
+    "porcelain",
+    "vanilla-js",
+    "ui",
+    "accessible"
+  ],
+  "exports": "./glaze-pull.js",
+  "files": [
+    "glaze-pull.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
