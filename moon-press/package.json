@@ -1,0 +1,37 @@
+{
+  "name": "@brajesh31-dev/moonkiln-ui-moon-press",
+  "version": "1.0.0",
+  "description": "Press a carved wooden die into soft porcelain and leave a crescent impression. The stamp rebounds; the mark stays.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "homepage": "https://brajesh31-dev.github.io/moonkiln-ui/moon-press/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moonkiln-ui.git",
+    "directory": "moon-press"
+  },
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/issues"
+  },
+  "keywords": [
+    "web-components",
+    "animation",
+    "porcelain",
+    "vanilla-js",
+    "ui",
+    "accessible"
+  ],
+  "exports": "./moon-press.js",
+  "files": [
+    "moon-press.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
