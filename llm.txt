@@ -1,0 +1,3 @@
+# Moonkiln UI
+
+For the project documentation index, see [llms.txt](llms.txt).
