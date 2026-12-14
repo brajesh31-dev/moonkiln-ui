@@ -7,9 +7,9 @@ const html = `<style>
 :host{display:block;color:#f4e4c9;--ink:#1a2127;font-family:system-ui,sans-serif}
 figure{margin:0;position:relative;border-radius:24px;border:1px solid #d5ae805e;overflow:hidden;background:radial-gradient(ellipse at 64% 11%,#62566b 0,#33353d 31%,#20282d 67%,#131a21 100%);box-shadow:inset 0 1px #f6d2a766;isolation:isolate}
 figure:before{content:"";position:absolute;inset:0;opacity:.34;pointer-events:none;background:repeating-linear-gradient(143deg,transparent 0 3px,#b1937b16 4px 5px,transparent 6px 8px);mix-blend-mode:screen}
-.ceramic{width:100%;display:block;position:relative;max-height:430px}
-.surface{transform-box:view-box;transform-origin:50% 49%;transform:rotate(var(--tilt,0deg));will-change:transform}
-.ink{transform-box:view-box;transform-origin:50% 63%;transform:scaleY(var(--pool,0.3));will-change:transform}
+.ceramic{width:100%;display:block;position:relative;max-height:430px;touch-action:pan-y}
+.surface{transform-box:view-box;transform-origin:50% 49%;transform:rotate(var(--tilt,0deg))}
+.ink{transform-box:view-box;transform-origin:50% 63%;transform:scaleY(var(--pool,0.3))}
 .halo{opacity:var(--light,.3)}
 label{display:grid;gap:7px;padding:0 22px 22px;color:#f0dcc1;position:relative;font-size:14px}
 label span{display:flex;justify-content:space-between}
