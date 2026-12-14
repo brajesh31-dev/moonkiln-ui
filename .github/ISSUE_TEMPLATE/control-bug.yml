@@ -1,0 +1,41 @@
+name: Control or gallery bug
+description: Report a reproducible Moonkiln control, motion, or accessibility problem.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: control
+    attributes:
+      label: Where did it happen?
+      options:
+        - Glaze Pull
+        - Kiln Damper
+        - Moon Press
+        - Ink Rinse
+        - Gallery or distribution
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and observed behavior
+      description: Include what you did, what happened, and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, device, package or gallery version
+      placeholder: Safari 18 on iPhone, gallery, reduced motion on
+    validations:
+      required: true
+  - type: dropdown
+    id: input
+    attributes:
+      label: Input method
+      options:
+        - Keyboard or assistive technology
+        - Touch
+        - Mouse or stylus
+        - Not applicable
+    validations:
+      required: true
