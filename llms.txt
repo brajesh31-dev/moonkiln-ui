@@ -1,0 +1,11 @@
+# Moonkiln UI
+> Four dependency-free porcelain Web Components by Brajesh Kumar.
+
+- [README](README.md)
+- [Component API](docs/components.md)
+- [Architecture](docs/architecture.md)
+- [Gallery](https://brajesh31-dev.github.io/moonkiln-ui/)
+- [Glaze Pull](https://brajesh31-dev.github.io/moonkiln-ui/glaze-pull/): Drag the porcelain rim to spread indigo glaze. On release the liquid rolls back into its resting curve. Use the range control to set the same value without dragging.
+- [Kiln Damper](https://brajesh31-dev.github.io/moonkiln-ui/kiln-damper/): Lift the damper to admit air, reveal the firebox and send a few live embers up the arch. Close it to slow the firing.
+- [Moon Press](https://brajesh31-dev.github.io/moonkiln-ui/moon-press/): Press a carved wooden die into soft porcelain and leave a crescent impression. The stamp rebounds; the mark stays.
+- [Ink Rinse](https://brajesh31-dev.github.io/moonkiln-ui/ink-rinse/): Dip a brush into the rinse bowl and watch three pigment layers expand at different speeds. Refresh to clear the water.
