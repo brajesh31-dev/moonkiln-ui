@@ -1,0 +1,37 @@
+{
+  "name": "@brajesh31-dev/moonkiln-ui-kiln-damper",
+  "version": "1.0.0",
+  "description": "Lift the damper to admit air, reveal the firebox and send a few live embers up the arch. Close it to slow the firing.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "homepage": "https://brajesh31-dev.github.io/moonkiln-ui/kiln-damper/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moonkiln-ui.git",
+    "directory": "kiln-damper"
+  },
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/issues"
+  },
+  "keywords": [
+    "web-components",
+    "animation",
+    "porcelain",
+    "vanilla-js",
+    "ui",
+    "accessible"
+  ],
+  "exports": "./kiln-damper.js",
+  "files": [
+    "kiln-damper.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
