@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "glaze-pull/glaze-pull.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MoonkilnGlazePull",
+          "tagName": "moonkiln-glaze-pull",
+          "customElement": true,
+          "description": "Drag the porcelain rim to spread indigo glaze. On release the liquid rolls back into its resting curve. Use the range control to set the same value without dragging.",
+          "events": [
+            {
+              "name": "moonkiln-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moonkiln-glaze-pull",
+          "declaration": {
+            "name": "MoonkilnGlazePull",
+            "module": "glaze-pull/glaze-pull.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "kiln-damper/kiln-damper.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MoonkilnKilnDamper",
+          "tagName": "moonkiln-kiln-damper",
+          "customElement": true,
+          "description": "Lift the damper to admit air, reveal the firebox and send a few live embers up the arch. Close it to slow the firing.",
+          "events": [
+            {
+              "name": "moonkiln-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moonkiln-kiln-damper",
+          "declaration": {
+            "name": "MoonkilnKilnDamper",
+            "module": "kiln-damper/kiln-damper.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "moon-press/moon-press.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MoonkilnMoonPress",
+          "tagName": "moonkiln-moon-press",
+          "customElement": true,
+          "description": "Press a carved wooden die into soft porcelain and leave a crescent impression. The stamp rebounds; the mark stays.",
+          "events": [
+            {
+              "name": "moonkiln-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moonkiln-moon-press",
+          "declaration": {
+            "name": "MoonkilnMoonPress",
+            "module": "moon-press/moon-press.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "ink-rinse/ink-rinse.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MoonkilnInkRinse",
+          "tagName": "moonkiln-ink-rinse",
+          "customElement": true,
+          "description": "Dip a brush into the rinse bowl and watch three pigment layers expand at different speeds. Refresh to clear the water.",
+          "events": [
+            {
+              "name": "moonkiln-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moonkiln-ink-rinse",
+          "declaration": {
+            "name": "MoonkilnInkRinse",
+            "module": "ink-rinse/ink-rinse.js"
+          }
+        }
+      ]
+    }
+  ]
+}
