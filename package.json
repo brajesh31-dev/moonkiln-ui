@@ -1,0 +1,54 @@
+{
+  "name": "@brajesh31-dev/moonkiln-ui",
+  "version": "1.0.0",
+  "description": "Original moonlit porcelain Web Components with useful, accessible material motion.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "homepage": "https://brajesh31-dev.github.io/moonkiln-ui/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moonkiln-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/issues"
+  },
+  "keywords": [
+    "web-components",
+    "animation",
+    "porcelain",
+    "vanilla-js",
+    "ui",
+    "accessible"
+  ],
+  "exports": {
+    ".": "./moonkiln-ui.js",
+    "./glaze-pull": "./glaze-pull/glaze-pull.js",
+    "./kiln-damper": "./kiln-damper/kiln-damper.js",
+    "./moon-press": "./moon-press/moon-press.js",
+    "./ink-rinse": "./ink-rinse/ink-rinse.js"
+  },
+  "files": [
+    "moonkiln-ui.js",
+    "glaze-pull/glaze-pull.js",
+    "kiln-damper/kiln-damper.js",
+    "moon-press/moon-press.js",
+    "ink-rinse/ink-rinse.js",
+    "LICENSE",
+    "README.md",
+    "NOTICE",
+    "custom-elements.json"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/package.mjs",
+    "test:browser": "node test/browser.mjs"
+  }
+}
