@@ -1,8 +1,21 @@
 # Moonkiln UI
 
+![Moonkiln lettering and porcelain studio mark](moonrise.svg)
+
 Four browser-native controls set in a moonlit porcelain studio. Each gesture drives a different material response: pulling a glaze rolls indigo around a bowl, opening a damper admits a pulse of heat, pressing a wooden seal leaves a crescent, and dipping a brush sets three pigment layers spreading in water.
 
-[Open the gallery](https://brajesh31-dev.github.io/moonkiln-ui/) · [API and accessibility](docs/components.md) · [Release checklist](docs/release.md)
+[Open the gallery](https://brajesh31-dev.github.io/moonkiln-ui/) · [Component API](docs/components.md) · [Accessibility](docs/accessibility.md) · [Release checklist](docs/release.md)
+
+## Contents
+
+- [Controls](#controls)
+- [Use one component](#use-one-component)
+- [Develop](#develop)
+- [Architecture](docs/architecture.md)
+- [Accessibility](docs/accessibility.md)
+- [Release checklist](docs/release.md)
+
+## Controls
 
 | Control | Demo | Package |
 | --- | --- | --- |
@@ -38,7 +51,7 @@ Node 22+ and Chromium for the browser check. No npm install is needed.
 npm test
 npm run build
 npm run pack
-CHROME_BIN=chromium npm run test:browser
+CHROMIUM_BIN=chromium npm run test:browser
 ```
 
 The gallery lives at the root; each component has its own top-level folder, source, license, package manifest and demo. `dist/` is generated. See [the architecture](docs/architecture.md).
